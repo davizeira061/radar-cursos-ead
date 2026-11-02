@@ -88,28 +88,28 @@ Para subir este projeto para a sua conta do GitHub:
 <!-- COURSES_START -->
 
 ## Radar Semanal de Cursos Gratuitos EAD
-> **Atualizado em:** 29/10/2026 a20 03:09 | **Total de Oportunidades Encontradas:** 12
+> **Atualizado em:** 02/11/2026 a54 21:14 | **Total de Oportunidades Encontradas:** 12
 
 Lista automatizada semanalmente via **GitHub Actions** cruzando APIs oficiais, feeds de cupons 100% OFF e instituicoes publicas de ensino.
 
-### 🌐 Infraestrutura, Redes & Segurança (12)
+### 🌐 Infraestrutura, Redes & Segurança (10)
 | Curso | Plataforma / Fonte | Destaque | Link Direto |
 | :--- | :--- | :---: | :---: |
-| **Avaliar bancos de dados do SQL Server para migração para o SQL do Azure**<br><small>Conheça várias ferramentas de avaliação que facilitam a migração de bancos de dados para o Azure, incluindo o SQL Server habilitado pelo Azure Arc, o Azure Migrate e o Serviço de Migração de Banco de Dados do Azure.</small> | `Microsoft Learn (Oficial Gratuito)` | `45 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/assess-sql-server-databases-for-migration-to-azure-sql/?WT.mc_id=api_CatalogApi) |
-| **Migrações do Azure DevOps para o GitHub Enterprise Parte III – Teste de Migração e Migração para Produção**<br><small>Saiba como concluir os estágios finais da migração do Azure DevOps para o GitHub Enterprise. Este módulo ajuda você a testar seu plano de migração com repositórios reais e realizar uma migração de produção suave, mantend...</small> | `Microsoft Learn (Oficial Gratuito)` | `19 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/ado-github-migrations-3/?WT.mc_id=api_CatalogApi) |
-| **Adicionar e dimensionar discos nas máquinas virtuais do Azure**<br><small>Saiba mais sobre suas opções de armazenamento de máquina virtual e como escolher entre os discos padrão e premium, gerenciados e não gerenciados para sua máquina virtual do Azure.</small> | `Microsoft Learn (Oficial Gratuito)` | `36 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/add-and-size-disks-in-azure-virtual-machines/?WT.mc_id=api_CatalogApi) |
-| **Gerenciar o acesso à Área de Trabalho Virtual do Azure**<br><small>Gerenciar o acesso à Área de Trabalho Virtual do Azure</small> | `Microsoft Learn (Oficial Gratuito)` | `40 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/manage-access/?WT.mc_id=api_CatalogApi) |
-| **Migrar instâncias locais do Windows Server para máquinas virtuais de IaaS do Azure**<br><small>Você pode planejar uma migração e selecionar as ferramentas de migração de servidor apropriadas. Você também aprenderá a usar as Migrações para Azure, como avaliar servidores físicos e como migrar esses servidores.</small> | `Microsoft Learn (Oficial Gratuito)` | `41 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/migrate-premises-windows-server-instances-azure-iaas-virtual-machines/?WT.mc_id=api_CatalogApi) |
-| **Hospedar um aplicativo Web com o Serviço de Aplicativo do Azure**<br><small>Crie um site usando C#, Java, Python ou Node.js e implante-o por meio da plataforma de aplicativo Web hospedada no Serviço de Aplicativo do Azure.</small> | `Microsoft Learn (Oficial Gratuito)` | `31 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/host-a-web-app-with-azure-app-service/?WT.mc_id=api_CatalogApi) |
-| **Migrações do Azure DevOps para o GitHub Enterprise Parte II – Avaliação do Ambiente de Origem e Configuração do Ambiente de Destino**<br><small>Este módulo orienta você pelas etapas críticas de preparação para migrar do AZure DevOps (ADO) para o GitHub Enterprise Cloud (GHEC). Você aprenderá a analisar a estrutura e as dependências do ambiente do ADO e traduzir ...</small> | `Microsoft Learn (Oficial Gratuito)` | `26 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/ado-github-migrations-2/?WT.mc_id=api_CatalogApi) |
-| **Implementar controles de segurança para aplicativos de funções Azure e aplicativos lógicos**<br><small>Implementar controles de segurança para aplicativos de funções Azure e aplicativos lógicos. Configure a autenticação e a autorização, as identidades gerenciadas, a integração de rede virtual e os pontos de extremidade pr...</small> | `Microsoft Learn (Oficial Gratuito)` | `28 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/implement-security-controls-function-logic-apps/?WT.mc_id=api_CatalogApi) |
-| **Avaliar estratégias de migração para o SQL do Azure**<br><small>Avaliar estratégias de migração para o SQL do Azure</small> | `Microsoft Learn (Oficial Gratuito)` | `22 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/evaluate-strategies-for-migrating-to-azure-sql/?WT.mc_id=api_CatalogApi) |
-| **Migrações de design**<br><small>Design e soluções de migração recomendadas do Azure Architect.</small> | `Microsoft Learn (Oficial Gratuito)` | `46 min - advanced` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/design-migrations/?WT.mc_id=api_CatalogApi) |
-| **Implementar o Azure Cosmos DB para operações de ponto NoSQL**<br><small>Escreva código para criar, ler, atualizar e excluir itens no Azure Cosmos DB para NoSQL.</small> | `Microsoft Learn (Oficial Gratuito)` | `45 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/implement-azure-cosmos-db-sql-api-point-operations/?WT.mc_id=api_CatalogApi) |
-| **Introdução à IA generativa no Banco de Dados do Azure para PostgreSQL**<br><small>Use a IA generativa no Banco de Dados do Azure para PostgreSQL.</small> | `Microsoft Learn (Oficial Gratuito)` | `57 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/get-started-generative-ai-azure-database-postgresql/?WT.mc_id=api_CatalogApi) |
+| **Obter dicas e truques para ensinar o exame IA-900 Fundamentos da IA do Microsoft Azure**<br><small>Obter dicas e truques para ensinar o exame IA-900 Fundamentos da IA do Microsoft Azure</small> | `Microsoft Learn (Oficial Gratuito)` | `54 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/get-tips-tricks-teach-ai-900-microsoft-azure-ai-fundamentals/?WT.mc_id=api_CatalogApi) |
+| **Ajustar consultas no Banco de Dados do Azure para PostgreSQL**<br><small>Os bancos de dados relacionais armazenam muitos tipos diferentes de dados para muitos tipos diferentes de aplicativos. Alguns bancos de dados têm milhares de usuários e outros têm apenas um usuário. Algumas tabelas têm d...</small> | `Microsoft Learn (Oficial Gratuito)` | `31 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/tune-queries-azure-database-for-postgresql/?WT.mc_id=api_CatalogApi) |
+| **Gerenciar tarefas de PaaS do Azure usando automação**<br><small>Gerenciar tarefas de PaaS do Azure usando automação</small> | `Microsoft Learn (Oficial Gratuito)` | `68 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/manage-azure-paas-resources-using-automated-methods/?WT.mc_id=api_CatalogApi) |
+| **Introdução ao Azure Local**<br><small>Neste módulo, você aprenderá como o Azure Local ajuda você a executar máquinas virtuais locais usando a infraestrutura hiperconvergente. Você também descobrirá como usar os serviços do Azure para gerenciamento centraliza...</small> | `Microsoft Learn (Oficial Gratuito)` | `15 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/azure-local/?WT.mc_id=api_CatalogApi) |
+| **Gerenciar o Microsoft Defender no cliente Windows**<br><small>Este módulo explica os recursos de segurança internos dos clientes Windows e como implementá-los usando políticas.</small> | `Microsoft Learn (Oficial Gratuito)` | `42 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/manage-defender-windows-client/?WT.mc_id=api_CatalogApi) |
+| **Descrever conceitos de segurança e conformidade**<br><small>Descreva os conceitos de segurança e conformidade.</small> | `Microsoft Learn (Oficial Gratuito)` | `48 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/describe-security-concepts-methodologies/?WT.mc_id=api_CatalogApi) |
+| **Entender como o Microsoft Defender para Nuvem dá suporte à segurança e à governança de IA no Azure**<br><small>Entenda como o Microsoft Defender para Nuvem fortalece a segurança de IA no Azure por meio do gerenciamento de postura e da integração com os principais serviços de governança e identidade.</small> | `Microsoft Learn (Oficial Gratuito)` | `26 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/defender-for-cloud-ai-understand-protections/?WT.mc_id=api_CatalogApi) |
+| **Backup e recuperação de Active Directory avançados**<br><small>Crie, valide e execute decisões de backup e recuperação com suporte para Active Directory Domain Services no Windows Server 2025.</small> | `Microsoft Learn (Oficial Gratuito)` | `130 min - advanced` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/active-directory-backup-recovery/?WT.mc_id=api_CatalogApi) |
+| **Implementar criptografia de disco para máquinas virtuais Azure**<br><small>Selecione e configure a abordagem de criptografia de disco correta para máquinas virtuais Azure. Compare as opções de criptografia de disco gerenciado, configure a criptografia no host com chaves gerenciadas pelo cliente...</small> | `Microsoft Learn (Oficial Gratuito)` | `25 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/implement-disk-encryption-azure-virtual-machines/?WT.mc_id=api_CatalogApi) |
+| **Implementar a implantação azul-verde e as alternâncias de funcionalidades**<br><small>Conheça as estratégias de implantação azul-verde, o gerenciamento de slots de implantação do Azure e a implementação de alternância de funcionalidades para entrega progressiva e mitigação de riscos.</small> | `Microsoft Learn (Oficial Gratuito)` | `26 min - advanced` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/implement-blue-green-deployment-feature-toggles/?WT.mc_id=api_CatalogApi) |
 
-### ⚙️ Desenvolvimento & DevOps (0)
-_Nenhum novo curso detectado nesta categoria nesta rodada._
+### ⚙️ Desenvolvimento & DevOps (1)
+| Curso | Plataforma / Fonte | Destaque | Link Direto |
+| :--- | :--- | :---: | :---: |
+| **Projeto de desafio – Criar um minijogo com o GitHub Copilot e o .NET**<br><small>Demonstre sua capacidade de analisar, criar e usar métodos diferentes para desenvolver um minigame de console no .NET com o GitHub Codespaces e o GitHub Copilot.</small> | `Microsoft Learn (Oficial Gratuito)` | `35 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/challenge-project-create-mini-game-with-copilot-dotnet/?WT.mc_id=api_CatalogApi) |
 
 ### 🐘 Desenvolvimento Backend com PHP (0)
 _Nenhum novo curso detectado nesta categoria nesta rodada._
@@ -117,8 +117,10 @@ _Nenhum novo curso detectado nesta categoria nesta rodada._
 ### 🏛️ Governança de TI & Estudos para Concursos (0)
 _Nenhum novo curso detectado nesta categoria nesta rodada._
 
-### 🚗 Mecânica & Diagnóstico Automotivo (0)
-_Nenhum novo curso detectado nesta categoria nesta rodada._
+### 🚗 Mecânica & Diagnóstico Automotivo (1)
+| Curso | Plataforma / Fonte | Destaque | Link Direto |
+| :--- | :--- | :---: | :---: |
+| **Design com inclusividade em mente**<br><small>Saiba como executar o design de produto inclusivo para usuários com funcionalidades diversas.</small> | `Microsoft Learn (Oficial Gratuito)` | `33 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/inclusive-design-principles/?WT.mc_id=api_CatalogApi) |
 
 
 
@@ -147,6 +149,7 @@ Para adicionar ou remover termos de busca, edite o arquivo [`config/keywords.jso
 ## 📜 Licença
 
 Distribuído sob a licença [MIT](./LICENSE).
+
 
 
 

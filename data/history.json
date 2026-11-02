@@ -1,4 +1,5 @@
 {
+  "updated_at": "2026-11-02T21:14:54Z",
   "seen_urls": [
     "https://learn.microsoft.com/pt-br/training/modules/experiment-azure-machine-learning/?WT.mc_id=api_CatalogApi",
     "https://learn.microsoft.com/pt-br/training/modules/csharp-if-elseif-else/?WT.mc_id=api_CatalogApi",
@@ -28,7 +29,18 @@
     "https://learn.microsoft.com/pt-br/training/modules/evaluate-strategies-for-migrating-to-azure-sql/?WT.mc_id=api_CatalogApi",
     "https://learn.microsoft.com/pt-br/training/modules/design-migrations/?WT.mc_id=api_CatalogApi",
     "https://learn.microsoft.com/pt-br/training/modules/implement-azure-cosmos-db-sql-api-point-operations/?WT.mc_id=api_CatalogApi",
-    "https://learn.microsoft.com/pt-br/training/modules/get-started-generative-ai-azure-database-postgresql/?WT.mc_id=api_CatalogApi"
-  ],
-  "updated_at": "2026-10-29T03:09:20Z"
+    "https://learn.microsoft.com/pt-br/training/modules/get-started-generative-ai-azure-database-postgresql/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/get-tips-tricks-teach-ai-900-microsoft-azure-ai-fundamentals/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/tune-queries-azure-database-for-postgresql/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/manage-azure-paas-resources-using-automated-methods/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/azure-local/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/challenge-project-create-mini-game-with-copilot-dotnet/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/manage-defender-windows-client/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/describe-security-concepts-methodologies/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/defender-for-cloud-ai-understand-protections/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/active-directory-backup-recovery/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/inclusive-design-principles/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/implement-disk-encryption-azure-virtual-machines/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/implement-blue-green-deployment-feature-toggles/?WT.mc_id=api_CatalogApi"
+  ]
 }
