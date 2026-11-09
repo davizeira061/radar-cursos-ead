@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-02T21:14:54Z",
+  "updated_at": "2026-11-09T21:49:41Z",
   "seen_urls": [
     "https://learn.microsoft.com/pt-br/training/modules/experiment-azure-machine-learning/?WT.mc_id=api_CatalogApi",
     "https://learn.microsoft.com/pt-br/training/modules/csharp-if-elseif-else/?WT.mc_id=api_CatalogApi",
@@ -41,6 +41,18 @@
     "https://learn.microsoft.com/pt-br/training/modules/active-directory-backup-recovery/?WT.mc_id=api_CatalogApi",
     "https://learn.microsoft.com/pt-br/training/modules/inclusive-design-principles/?WT.mc_id=api_CatalogApi",
     "https://learn.microsoft.com/pt-br/training/modules/implement-disk-encryption-azure-virtual-machines/?WT.mc_id=api_CatalogApi",
-    "https://learn.microsoft.com/pt-br/training/modules/implement-blue-green-deployment-feature-toggles/?WT.mc_id=api_CatalogApi"
+    "https://learn.microsoft.com/pt-br/training/modules/implement-blue-green-deployment-feature-toggles/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/security-monitoring-and-governance/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/secure-azure-openai-authentication-authorization/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/manage-exchange-online-use-windows-powershell/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/continuous-validate-test-mission-critical-workloads/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/create-azure-resources-using-azure-resource-manager-templates/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/security-copilot-describe-core-features/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/extract-insights-using-azure-ai-language-azure-database-postgresq/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/audit-security-of-windows-server-iaas-virtual-machines/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/work-smarter-copilot-hr/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/design-compute-solution/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/enforce-power-bi-model-security/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/fabric-transform-data-tsql/?WT.mc_id=api_CatalogApi"
   ]
 }
