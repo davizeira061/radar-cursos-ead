@@ -1,5 +1,4 @@
 {
-  "updated_at": "2026-11-09T21:49:41Z",
   "seen_urls": [
     "https://learn.microsoft.com/pt-br/training/modules/experiment-azure-machine-learning/?WT.mc_id=api_CatalogApi",
     "https://learn.microsoft.com/pt-br/training/modules/csharp-if-elseif-else/?WT.mc_id=api_CatalogApi",
@@ -53,6 +52,19 @@
     "https://learn.microsoft.com/pt-br/training/modules/work-smarter-copilot-hr/?WT.mc_id=api_CatalogApi",
     "https://learn.microsoft.com/pt-br/training/modules/design-compute-solution/?WT.mc_id=api_CatalogApi",
     "https://learn.microsoft.com/pt-br/training/modules/enforce-power-bi-model-security/?WT.mc_id=api_CatalogApi",
-    "https://learn.microsoft.com/pt-br/training/modules/fabric-transform-data-tsql/?WT.mc_id=api_CatalogApi"
-  ]
+    "https://learn.microsoft.com/pt-br/training/modules/fabric-transform-data-tsql/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/intro-to-azure-sentinel/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/store-retrieve-json-files/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/deploy-use-azure-container-registry/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/active-directory-site-replication/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/measure-performance-azure-cosmos-db-sql-api/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/implement-windows-server-data-deduplication/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/ai-workload-visibility/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/implement-security-controls-kubernetes/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/azure-well-architected-cost-optimization/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/create-manage-scheduled-jobs-use-windows-powershell/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/summarize-data-azure-ai-services-azure-database-postgresql/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/manage-certificates-monitor-key-vault/?WT.mc_id=api_CatalogApi"
+  ],
+  "updated_at": "2026-11-16T21:29:23Z"
 }
