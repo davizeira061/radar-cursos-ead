@@ -88,39 +88,40 @@ Para subir este projeto para a sua conta do GitHub:
 <!-- COURSES_START -->
 
 ## Radar Semanal de Cursos Gratuitos EAD
-> **Atualizado em:** 16/11/2026 a23 21:29 | **Total de Oportunidades Encontradas:** 12
+> **Atualizado em:** 23/11/2026 a19 23:11 | **Total de Oportunidades Encontradas:** 12
 
 Lista automatizada semanalmente via **GitHub Actions** cruzando APIs oficiais, feeds de cupons 100% OFF e instituicoes publicas de ensino.
 
-### 🌐 Infraestrutura, Redes & Segurança (9)
+### 🌐 Infraestrutura, Redes & Segurança (7)
 | Curso | Plataforma / Fonte | Destaque | Link Direto |
 | :--- | :--- | :---: | :---: |
-| **Introdução ao Microsoft Sentinel**<br><small>Familiarize-se com o Microsoft Sentinel, um serviço de SIEM (gerenciamento de evento e informações de segurança) nativo de nuvem.</small> | `Microsoft Learn (Oficial Gratuito)` | `29 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/intro-to-azure-sentinel/?WT.mc_id=api_CatalogApi) |
-| **Implantar e usar o Registro de Contêiner do Azure**<br><small>Saiba como criar um serviço de registro privado para criar, armazenar e gerenciar imagens de contêiner e artefatos relacionados.</small> | `Microsoft Learn (Oficial Gratuito)` | `39 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/deploy-use-azure-container-registry/?WT.mc_id=api_CatalogApi) |
-| **Sites, topologia e replicação do Active Directory**<br><small>Projete a topologia de sites do Active Directory e analise os metadados de replicação do Active Directory, incluindo o controle de prioridade de replicação do Windows Server 2025.</small> | `Microsoft Learn (Oficial Gratuito)` | `190 min - advanced` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/active-directory-site-replication/?WT.mc_id=api_CatalogApi) |
-| **Medir o desempenho no Azure Cosmos DB for NoSQL**<br><small>Aprendemos a usar o Azure Monitor para criar e analisar dados de monitoramento para o Azure Cosmos DB.</small> | `Microsoft Learn (Oficial Gratuito)` | `42 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/measure-performance-azure-cosmos-db-sql-api/?WT.mc_id=api_CatalogApi) |
-| **Implementar a Eliminação de Duplicação de Dados do Windows Server**<br><small>Saiba como implementar a Eliminação de Duplicação de Dados em Windows Server para reduzir o consumo de armazenamento para compartilhamentos de arquivos, implantações de VDI, distribuição de software e volumes de backup.</small> | `Microsoft Learn (Oficial Gratuito)` | `45 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/implement-windows-server-data-deduplication/?WT.mc_id=api_CatalogApi) |
-| **Implementar controles de segurança para Serviço de Kubernetes do Azure**<br><small>Implementar controles de segurança para Serviço de Kubernetes do Azure. Configure a integração com o Microsoft Entra e o RBAC do Kubernetes para autenticação e autorização do servidor da API, e imponha políticas de rede ...</small> | `Microsoft Learn (Oficial Gratuito)` | `31 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/implement-security-controls-kubernetes/?WT.mc_id=api_CatalogApi) |
-| **Microsoft Azure Well-Architected Framework – Otimização de custos**<br><small>Aplique as diretrizes de otimização de custos em sua arquitetura para sustentar e melhorar o retorno sobre o investimento (ROI).</small> | `Microsoft Learn (Oficial Gratuito)` | `64 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/azure-well-architected-cost-optimization/?WT.mc_id=api_CatalogApi) |
-| **Resumir dados com as Ferramentas Foundry e o Banco de Dados do Azure para PostgreSQL**<br><small>Saiba como resumir dados com as Ferramentas Foundry (Foundry Tools) e o Banco de Dados do Azure para PostgreSQL.</small> | `Microsoft Learn (Oficial Gratuito)` | `21 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/summarize-data-azure-ai-services-azure-database-postgresql/?WT.mc_id=api_CatalogApi) |
-| **Gerenciar certificados e monitorar Azure Key Vault**<br><small>Gerencie o ciclo de vida de certificados no Azure Key Vault por meio de emissão integrada pela AC e renovação automática, e habilite o registro de logs de diagnóstico para criar uma trilha de auditoria pronta para invest...</small> | `Microsoft Learn (Oficial Gratuito)` | `20 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/manage-certificates-monitor-key-vault/?WT.mc_id=api_CatalogApi) |
+| **Implementar processos de ciclo de vida de desenvolvimento no Azure Databricks**<br><small>Saiba como implementar processos de ciclo de vida de desenvolvimento em Azure Databricks, incluindo controle de versão do Git, estratégias de ramificação, abordagens de teste e implantação declarativa do Pacote de Automa...</small> | `Microsoft Learn (Oficial Gratuito)` | `87 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/implement-development-lifecycle-processes-in-azure-databricks/?WT.mc_id=api_CatalogApi) |
+| **Ajustar o sensor do Microsoft Defender para IoT OT**<br><small>Saiba como preparar sua implantação do Microsoft Defender para IoT para monitorar sua rede OT.</small> | `Microsoft Learn (Oficial Gratuito)` | `54 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/defender-iot-fine-tune-deployment/?WT.mc_id=api_CatalogApi) |
+| **Criar back-ends de IA sem servidor com o Azure Functions**<br><small>Saiba como usar o Azure Functions como computação leve sem servidor para cargas de trabalho de IA, incluindo pontos de extremidade de inferência, processadores de eventos e integração com os serviços do Azure.</small> | `Microsoft Learn (Oficial Gratuito)` | `98 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/build-backends-azure-functions/?WT.mc_id=api_CatalogApi) |
+| **Criar um aplicativo Web de chamadas de voz com os Serviços de Comunicação do Azure**<br><small>Neste módulo, você cria um aplicativo Web básico que pode ser usado para chamadas de voz com os Serviços de Comunicação do Azure.</small> | `Microsoft Learn (Oficial Gratuito)` | `16 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/communication-services-voice-calling-web-app/?WT.mc_id=api_CatalogApi) |
+| **Criar um aplicativo cliente do Azure Content Understanding**<br><small>Use a API de Compreensão de Conteúdo do Azure para análise de conteúdo multimodal e extração de informações.</small> | `Microsoft Learn (Oficial Gratuito)` | `60 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/analyze-content-ai-api/?WT.mc_id=api_CatalogApi) |
+| **Introdução à autenticação de identidade gerenciada do Azure OpenAI com JavaScript**<br><small>Saiba mais sobre a autenticação de identidade gerenciada do Azure OpenAI com JavaScript.</small> | `Microsoft Learn (Oficial Gratuito)` | `29 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/intro-azure-openai-managed-identity-auth-javascript/?WT.mc_id=api_CatalogApi) |
+| **Entender o banco de dados Active Directory Domain Services e o SYSVOL**<br><small>Entenda como Active Directory controladores de domínio armazenam e replicam dados de diretório e SYSVOL.</small> | `Microsoft Learn (Oficial Gratuito)` | `69 min - advanced` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/understand-active-directory-database/?WT.mc_id=api_CatalogApi) |
 
-### ⚙️ Desenvolvimento & DevOps (1)
+### ⚙️ Desenvolvimento & DevOps (2)
 | Curso | Plataforma / Fonte | Destaque | Link Direto |
 | :--- | :--- | :---: | :---: |
-| **Criar e gerenciar trabalhos agendados usando o Windows PowerShell**<br><small>Criar e gerenciar trabalhos agendados usando o Windows PowerShell</small> | `Microsoft Learn (Oficial Gratuito)` | `48 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/create-manage-scheduled-jobs-use-windows-powershell/?WT.mc_id=api_CatalogApi) |
+| **Organizar dados com coleções**<br><small>Saiba como organizar dados relacionados em Python usando listas e dicionários e escolher a estrutura certa para o trabalho.</small> | `Microsoft Learn (Oficial Gratuito)` | `51 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/organize-data-with-collections-python/?WT.mc_id=api_CatalogApi) |
+| **IA responsável com GitHub Copilot**<br><small>Esse módulo explora o uso responsável da IA ​​no contexto do GitHub Copilot, uma ferramenta de IA generativa para desenvolvedores. Ele fornecerá a você o conhecimento e as habilidades para aproveitar o Copilot de forma e...</small> | `Microsoft Learn (Oficial Gratuito)` | `15 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/responsible-ai-with-github-copilot/?WT.mc_id=api_CatalogApi) |
 
 ### 🐘 Desenvolvimento Backend com PHP (0)
 _Nenhum novo curso detectado nesta categoria nesta rodada._
 
-### 🏛️ Governança de TI & Estudos para Concursos (0)
-_Nenhum novo curso detectado nesta categoria nesta rodada._
-
-### 🚗 Mecânica & Diagnóstico Automotivo (2)
+### 🏛️ Governança de TI & Estudos para Concursos (2)
 | Curso | Plataforma / Fonte | Destaque | Link Direto |
 | :--- | :--- | :---: | :---: |
-| **Armazenar e recuperar arquivos JSON**<br><small>Saiba como serializar e desserializar cadeias de caracteres JSON (JavaScript Object Notation) usando a classe JsonSerializer, a classe JsonSerializerOptions e objetos de transferência de dados.</small> | `Microsoft Learn (Oficial Gratuito)` | `72 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/store-retrieve-json-files/?WT.mc_id=api_CatalogApi) |
-| **Obter visibilidade das cargas de trabalho de IA com o Gerenciador de Tarefas do Windows**<br><small>Neste módulo, você explorará como Windows Gerenciador de Tarefas fornece visibilidade das cargas de trabalho de IA em execução em dispositivos com suporte. Você aprenderá a monitorar a utilização do mecanismo neural de N...</small> | `Microsoft Learn (Oficial Gratuito)` | `32 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/ai-workload-visibility/?WT.mc_id=api_CatalogApi) |
+| **Os princípios da Engenharia de Software Sustentável**<br><small>A Engenharia de Software Sustentável é uma disciplina emergente na interseção de ciência do clima, software, hardware, mercados de eletricidade e design de data center. Os princípios da Engenharia de Software Sustentável...</small> | `Microsoft Learn (Oficial Gratuito)` | `25 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/sustainable-software-engineering-overview/?WT.mc_id=api_CatalogApi) |
+| **Planejar, implementar e gerenciar a revisão de acesso**<br><small>Depois que a identidade é implantada, a governança apropriada que usa revisões de acesso é necessária para uma solução segura. Explore como planejar e implementar as revisões de acesso.</small> | `Microsoft Learn (Oficial Gratuito)` | `50 min - advanced` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/plan-implement-manage-access-review/?WT.mc_id=api_CatalogApi) |
+
+### 🚗 Mecânica & Diagnóstico Automotivo (1)
+| Curso | Plataforma / Fonte | Destaque | Link Direto |
+| :--- | :--- | :---: | :---: |
+| **Descobrir insights mais rápidos com pesquisa de Windows aprimorada**<br><small>Neste módulo, você aprenderá como o Improved Windows Search usa a IA para interpretar a intenção do usuário e fornecer resultados mais relevantes por meio de consultas de linguagem natural. Você também explora como recur...</small> | `Microsoft Learn (Oficial Gratuito)` | `20 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/improved-windows-search/?WT.mc_id=api_CatalogApi) |
 
 
 
@@ -149,6 +150,7 @@ Para adicionar ou remover termos de busca, edite o arquivo [`config/keywords.jso
 ## 📜 Licença
 
 Distribuído sob a licença [MIT](./LICENSE).
+
 
 
 

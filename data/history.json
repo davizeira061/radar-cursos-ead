@@ -1,4 +1,5 @@
 {
+  "updated_at": "2026-11-23T23:11:19Z",
   "seen_urls": [
     "https://learn.microsoft.com/pt-br/training/modules/experiment-azure-machine-learning/?WT.mc_id=api_CatalogApi",
     "https://learn.microsoft.com/pt-br/training/modules/csharp-if-elseif-else/?WT.mc_id=api_CatalogApi",
@@ -64,7 +65,18 @@
     "https://learn.microsoft.com/pt-br/training/modules/azure-well-architected-cost-optimization/?WT.mc_id=api_CatalogApi",
     "https://learn.microsoft.com/pt-br/training/modules/create-manage-scheduled-jobs-use-windows-powershell/?WT.mc_id=api_CatalogApi",
     "https://learn.microsoft.com/pt-br/training/modules/summarize-data-azure-ai-services-azure-database-postgresql/?WT.mc_id=api_CatalogApi",
-    "https://learn.microsoft.com/pt-br/training/modules/manage-certificates-monitor-key-vault/?WT.mc_id=api_CatalogApi"
-  ],
-  "updated_at": "2026-11-16T21:29:23Z"
+    "https://learn.microsoft.com/pt-br/training/modules/manage-certificates-monitor-key-vault/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/implement-development-lifecycle-processes-in-azure-databricks/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/organize-data-with-collections-python/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/defender-iot-fine-tune-deployment/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/build-backends-azure-functions/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/communication-services-voice-calling-web-app/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/sustainable-software-engineering-overview/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/plan-implement-manage-access-review/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/analyze-content-ai-api/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/intro-azure-openai-managed-identity-auth-javascript/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/responsible-ai-with-github-copilot/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/improved-windows-search/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/understand-active-directory-database/?WT.mc_id=api_CatalogApi"
+  ]
 }
