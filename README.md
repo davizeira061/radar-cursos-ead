@@ -88,40 +88,38 @@ Para subir este projeto para a sua conta do GitHub:
 <!-- COURSES_START -->
 
 ## Radar Semanal de Cursos Gratuitos EAD
-> **Atualizado em:** 23/11/2026 a19 23:11 | **Total de Oportunidades Encontradas:** 12
+> **Atualizado em:** 01/12/2026 a40 00:47 | **Total de Oportunidades Encontradas:** 12
 
 Lista automatizada semanalmente via **GitHub Actions** cruzando APIs oficiais, feeds de cupons 100% OFF e instituicoes publicas de ensino.
 
-### 🌐 Infraestrutura, Redes & Segurança (7)
+### 🌐 Infraestrutura, Redes & Segurança (11)
 | Curso | Plataforma / Fonte | Destaque | Link Direto |
 | :--- | :--- | :---: | :---: |
-| **Implementar processos de ciclo de vida de desenvolvimento no Azure Databricks**<br><small>Saiba como implementar processos de ciclo de vida de desenvolvimento em Azure Databricks, incluindo controle de versão do Git, estratégias de ramificação, abordagens de teste e implantação declarativa do Pacote de Automa...</small> | `Microsoft Learn (Oficial Gratuito)` | `87 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/implement-development-lifecycle-processes-in-azure-databricks/?WT.mc_id=api_CatalogApi) |
-| **Ajustar o sensor do Microsoft Defender para IoT OT**<br><small>Saiba como preparar sua implantação do Microsoft Defender para IoT para monitorar sua rede OT.</small> | `Microsoft Learn (Oficial Gratuito)` | `54 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/defender-iot-fine-tune-deployment/?WT.mc_id=api_CatalogApi) |
-| **Criar back-ends de IA sem servidor com o Azure Functions**<br><small>Saiba como usar o Azure Functions como computação leve sem servidor para cargas de trabalho de IA, incluindo pontos de extremidade de inferência, processadores de eventos e integração com os serviços do Azure.</small> | `Microsoft Learn (Oficial Gratuito)` | `98 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/build-backends-azure-functions/?WT.mc_id=api_CatalogApi) |
-| **Criar um aplicativo Web de chamadas de voz com os Serviços de Comunicação do Azure**<br><small>Neste módulo, você cria um aplicativo Web básico que pode ser usado para chamadas de voz com os Serviços de Comunicação do Azure.</small> | `Microsoft Learn (Oficial Gratuito)` | `16 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/communication-services-voice-calling-web-app/?WT.mc_id=api_CatalogApi) |
-| **Criar um aplicativo cliente do Azure Content Understanding**<br><small>Use a API de Compreensão de Conteúdo do Azure para análise de conteúdo multimodal e extração de informações.</small> | `Microsoft Learn (Oficial Gratuito)` | `60 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/analyze-content-ai-api/?WT.mc_id=api_CatalogApi) |
-| **Introdução à autenticação de identidade gerenciada do Azure OpenAI com JavaScript**<br><small>Saiba mais sobre a autenticação de identidade gerenciada do Azure OpenAI com JavaScript.</small> | `Microsoft Learn (Oficial Gratuito)` | `29 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/intro-azure-openai-managed-identity-auth-javascript/?WT.mc_id=api_CatalogApi) |
-| **Entender o banco de dados Active Directory Domain Services e o SYSVOL**<br><small>Entenda como Active Directory controladores de domínio armazenam e replicam dados de diretório e SYSVOL.</small> | `Microsoft Learn (Oficial Gratuito)` | `69 min - advanced` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/understand-active-directory-database/?WT.mc_id=api_CatalogApi) |
+| **Criar uma arquitetura Azure Local, um modelo de implantação e um plano de suporte**<br><small>Crie uma arquitetura Azure Local selecionando um modelo de implantação com suporte, mapeando dependências, calculando a capacidade de estado de falha e definindo a responsabilidade pelo suporte.</small> | `Microsoft Learn (Oficial Gratuito)` | `120 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/azure-local-architecture-deployment-support/?WT.mc_id=api_CatalogApi) |
+| **Acelere sua jornada de migração, modernização e inovação de armazenamento para Azure**<br><small>Planeje sua migração de armazenamento para Azure avaliando seu ambiente, selecionando ferramentas e validando a integridade dos dados.</small> | `Microsoft Learn (Oficial Gratuito)` | `63 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/azure-storage-migration/?WT.mc_id=api_CatalogApi) |
+| **Implementar o Monitoramento do Azure para cargas de trabalho do SAP em VMs do Azure**<br><small>Explore a configuração do Monitoramento do Azure para cargas de trabalho SAP em Máquinas Virtuais do Azure.</small> | `Microsoft Learn (Oficial Gratuito)` | `23 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/implement-azure-monitoring-sap-workloads-azure-virtual-machines/?WT.mc_id=api_CatalogApi) |
+| **Introdução ao Banco de Dados do Azure para MySQL**<br><small>Descreva como o Banco de Dados do Azure para MySQL dá suporte a cargas de trabalho críticas com desempenho previsível e escalabilidade dinâmica. Determine se você deve implementar o Banco de Dados do Azure para MySQL a f...</small> | `Microsoft Learn (Oficial Gratuito)` | `33 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/intro-to-azure-database-for-mysql/?WT.mc_id=api_CatalogApi) |
+| **Configurar e gerenciar soluções de automação e monitoramento de segurança**<br><small>Saiba como configurar o Azure Monitor e o Microsoft Sentinel para o monitoramento automático de segurança e resposta nas configurações de nuvem.</small> | `Microsoft Learn (Oficial Gratuito)` | `72 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/security-monitoring-automation-solutions/?WT.mc_id=api_CatalogApi) |
+| **Criar aplicativos RAG com Azure Cosmos DB para NoSQL**<br><small>Trabalhe com o loop de geração aumentada por recuperação no Azure Cosmos DB for NoSQL: prepare o conteúdo para recuperação, baseie e cite uma resposta gerada, defenda o limite entre evidência e instrução e orquestre o pi...</small> | `Microsoft Learn (Oficial Gratuito)` | `100 min - advanced` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/build-retrieval-augmented-generation-applications-azure-cosmos-db-nosql/?WT.mc_id=api_CatalogApi) |
+| **Introdução ao Gateway de VPN do Azure**<br><small>Saiba o que o Gateway de VPN do Azure faz, como ele funciona e quando você deve optar por usar o Gateway de VPN do Azure como uma solução para atender às necessidades da sua organização.</small> | `Microsoft Learn (Oficial Gratuito)` | `18 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/intro-to-azure-vpn-gateway/?WT.mc_id=api_CatalogApi) |
+| **Integrar os Serviços de Nuvem do Azure ao projeto do Unity no HoloLens 2**<br><small>Adicione serviços de nuvem do Azure, como o Armazenamento do Azure e a Visão Personalizada do Azure para seu aplicativo de realidade misturada.</small> | `Microsoft Learn (Oficial Gratuito)` | `27 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/azure-cloud-services-tutorials/?WT.mc_id=api_CatalogApi) |
+| **Orquestrar a movimentação e a transformação de dados no Azure Data Factory**<br><small>Orquestrar a movimentação e a transformação de dados no Azure Data Factory</small> | `Microsoft Learn (Oficial Gratuito)` | `38 min - intermediate` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/orchestrate-data-movement-transformation-azure-data-factory/?WT.mc_id=api_CatalogApi) |
+| **Comprar o plano de economia do Azure para computação**<br><small>Comprar o plano de economia do Azure para computação ajuda os clientes a minimizar os próprios custos operacionais.</small> | `Microsoft Learn (Oficial Gratuito)` | `27 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/azure-savings-plan-for-compute/?WT.mc_id=api_CatalogApi) |
+| **Explorar licenciamento, preço e suporte para SAP em máquinas virtuais do Azure**<br><small>Este módulo explora os custos e requisitos de licenciamento do Azure e do SAP e percorre o processo de solicitação de suporte para máquinas virtuais do Azure. Prepare-se para o Exame AZ-120 Planning and Administering Mic...</small> | `Microsoft Learn (Oficial Gratuito)` | `12 min - advanced` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/explore-licensing-pricing-support/?WT.mc_id=api_CatalogApi) |
 
-### ⚙️ Desenvolvimento & DevOps (2)
-| Curso | Plataforma / Fonte | Destaque | Link Direto |
-| :--- | :--- | :---: | :---: |
-| **Organizar dados com coleções**<br><small>Saiba como organizar dados relacionados em Python usando listas e dicionários e escolher a estrutura certa para o trabalho.</small> | `Microsoft Learn (Oficial Gratuito)` | `51 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/organize-data-with-collections-python/?WT.mc_id=api_CatalogApi) |
-| **IA responsável com GitHub Copilot**<br><small>Esse módulo explora o uso responsável da IA ​​no contexto do GitHub Copilot, uma ferramenta de IA generativa para desenvolvedores. Ele fornecerá a você o conhecimento e as habilidades para aproveitar o Copilot de forma e...</small> | `Microsoft Learn (Oficial Gratuito)` | `15 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/responsible-ai-with-github-copilot/?WT.mc_id=api_CatalogApi) |
-
-### 🐘 Desenvolvimento Backend com PHP (0)
+### ⚙️ Desenvolvimento & DevOps (0)
 _Nenhum novo curso detectado nesta categoria nesta rodada._
 
-### 🏛️ Governança de TI & Estudos para Concursos (2)
+### 🐘 Desenvolvimento Backend com PHP (1)
 | Curso | Plataforma / Fonte | Destaque | Link Direto |
 | :--- | :--- | :---: | :---: |
-| **Os princípios da Engenharia de Software Sustentável**<br><small>A Engenharia de Software Sustentável é uma disciplina emergente na interseção de ciência do clima, software, hardware, mercados de eletricidade e design de data center. Os princípios da Engenharia de Software Sustentável...</small> | `Microsoft Learn (Oficial Gratuito)` | `25 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/sustainable-software-engineering-overview/?WT.mc_id=api_CatalogApi) |
-| **Planejar, implementar e gerenciar a revisão de acesso**<br><small>Depois que a identidade é implantada, a governança apropriada que usa revisões de acesso é necessária para uma solução segura. Explore como planejar e implementar as revisões de acesso.</small> | `Microsoft Learn (Oficial Gratuito)` | `50 min - advanced` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/plan-implement-manage-access-review/?WT.mc_id=api_CatalogApi) |
+| **Combinar resultados de consulta com operadores de conjunto**<br><small>Combine os resultados da consulta com operadores de conjunto usando Transact-SQL.</small> | `Microsoft Learn (Oficial Gratuito)` | `48 min - advanced` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/combine-query-results-set-operators/?WT.mc_id=api_CatalogApi) |
 
-### 🚗 Mecânica & Diagnóstico Automotivo (1)
-| Curso | Plataforma / Fonte | Destaque | Link Direto |
-| :--- | :--- | :---: | :---: |
-| **Descobrir insights mais rápidos com pesquisa de Windows aprimorada**<br><small>Neste módulo, você aprenderá como o Improved Windows Search usa a IA para interpretar a intenção do usuário e fornecer resultados mais relevantes por meio de consultas de linguagem natural. Você também explora como recur...</small> | `Microsoft Learn (Oficial Gratuito)` | `20 min - beginner` | [Acessar Curso](https://learn.microsoft.com/pt-br/training/modules/improved-windows-search/?WT.mc_id=api_CatalogApi) |
+### 🏛️ Governança de TI & Estudos para Concursos (0)
+_Nenhum novo curso detectado nesta categoria nesta rodada._
+
+### 🚗 Mecânica & Diagnóstico Automotivo (0)
+_Nenhum novo curso detectado nesta categoria nesta rodada._
 
 
 
@@ -150,6 +148,7 @@ Para adicionar ou remover termos de busca, edite o arquivo [`config/keywords.jso
 ## 📜 Licença
 
 Distribuído sob a licença [MIT](./LICENSE).
+
 
 
 

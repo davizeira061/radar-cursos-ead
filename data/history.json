@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T23:11:19Z",
+  "updated_at": "2026-12-01T00:47:40Z",
   "seen_urls": [
     "https://learn.microsoft.com/pt-br/training/modules/experiment-azure-machine-learning/?WT.mc_id=api_CatalogApi",
     "https://learn.microsoft.com/pt-br/training/modules/csharp-if-elseif-else/?WT.mc_id=api_CatalogApi",
@@ -77,6 +77,18 @@
     "https://learn.microsoft.com/pt-br/training/modules/intro-azure-openai-managed-identity-auth-javascript/?WT.mc_id=api_CatalogApi",
     "https://learn.microsoft.com/pt-br/training/modules/responsible-ai-with-github-copilot/?WT.mc_id=api_CatalogApi",
     "https://learn.microsoft.com/pt-br/training/modules/improved-windows-search/?WT.mc_id=api_CatalogApi",
-    "https://learn.microsoft.com/pt-br/training/modules/understand-active-directory-database/?WT.mc_id=api_CatalogApi"
+    "https://learn.microsoft.com/pt-br/training/modules/understand-active-directory-database/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/azure-local-architecture-deployment-support/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/azure-storage-migration/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/implement-azure-monitoring-sap-workloads-azure-virtual-machines/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/intro-to-azure-database-for-mysql/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/security-monitoring-automation-solutions/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/build-retrieval-augmented-generation-applications-azure-cosmos-db-nosql/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/intro-to-azure-vpn-gateway/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/azure-cloud-services-tutorials/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/orchestrate-data-movement-transformation-azure-data-factory/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/combine-query-results-set-operators/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/azure-savings-plan-for-compute/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/explore-licensing-pricing-support/?WT.mc_id=api_CatalogApi"
   ]
 }
