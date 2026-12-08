@@ -1,5 +1,4 @@
 {
-  "updated_at": "2026-12-01T00:47:40Z",
   "seen_urls": [
     "https://learn.microsoft.com/pt-br/training/modules/experiment-azure-machine-learning/?WT.mc_id=api_CatalogApi",
     "https://learn.microsoft.com/pt-br/training/modules/csharp-if-elseif-else/?WT.mc_id=api_CatalogApi",
@@ -89,6 +88,19 @@
     "https://learn.microsoft.com/pt-br/training/modules/orchestrate-data-movement-transformation-azure-data-factory/?WT.mc_id=api_CatalogApi",
     "https://learn.microsoft.com/pt-br/training/modules/combine-query-results-set-operators/?WT.mc_id=api_CatalogApi",
     "https://learn.microsoft.com/pt-br/training/modules/azure-savings-plan-for-compute/?WT.mc_id=api_CatalogApi",
-    "https://learn.microsoft.com/pt-br/training/modules/explore-licensing-pricing-support/?WT.mc_id=api_CatalogApi"
-  ]
+    "https://learn.microsoft.com/pt-br/training/modules/explore-licensing-pricing-support/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/configure-azure-app-services/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/secure-azure-arc-enabled-servers/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/understand-windows-powershell-pipeline/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/manage-sharepoint-online-use-windows-powershell/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/intro-azure-openai-managed-identity-auth-dotnet/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/instrument-app-opentelemetry/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/ingest-data-into-unity-catalog/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/security-remediation/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/introduction-sap-microsoft-cloud/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/describe-how-git-manages-source-control/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/use-github-copilot-cloud-operations/?WT.mc_id=api_CatalogApi",
+    "https://learn.microsoft.com/pt-br/training/modules/get-started-with-ai/?WT.mc_id=api_CatalogApi"
+  ],
+  "updated_at": "2026-12-08T01:03:24Z"
 }
